@@ -90,7 +90,6 @@ h1 {
 }
 
 input[type="time"] {
-  width: 100%;
   padding: 14px;
   margin-bottom: 15px;
   border: none;
@@ -133,10 +132,6 @@ input[type="time"] {
 
 .card:hover {
   transform: translateY(-3px);
-}
-
-input[type='time'] {
-  width: 100%;
 }
 
 .card h3 {
