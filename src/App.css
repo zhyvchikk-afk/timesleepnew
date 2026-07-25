@@ -90,6 +90,8 @@ h1 {
 }
 
 input[type="time"] {
+  display: block;
+  margin: 0 auto;
   padding: 14px;
   margin-bottom: 15px;
   border: none;
